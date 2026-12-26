@@ -6,6 +6,8 @@ Rectangle {
     color: "black"
     focus: true
 
+    property string themeFont: "Iosevka Custom"
+
     property int userIdx: Math.min(Math.max(userModel.lastIndex, 0), Math.max(userModel.count - 1, 0))
     property int sessionIdx: Math.min(Math.max(sessionModel.lastIndex, 0), Math.max(sessionModel.count - 1, 0))
     // shortcut: SDDM exposes these models as QAbstractItemModel, so instance enum lookup is undefined; use literal role ids
@@ -61,6 +63,7 @@ Rectangle {
                 anchors.centerIn: parent
                 text: root.userName
                 color: "white"
+                font.family: root.themeFont
                 font.pixelSize: 20
                 font.bold: true
             }
@@ -87,6 +90,7 @@ Rectangle {
                 anchors.margins: 14
                 echoMode: TextInput.Password
                 color: "white"
+                font.family: root.themeFont
                 font.bold: true
                 verticalAlignment: TextInput.AlignVCenter
                 selectByMouse: true
@@ -109,6 +113,7 @@ Rectangle {
                     anchors.verticalCenter: parent.verticalCenter
                     text: root.sessionName
                     color: "#cccccc"
+                    font.family: root.themeFont
                     font.pixelSize: 20
                     font.bold: true
                 }
@@ -129,6 +134,7 @@ Rectangle {
                     anchors.verticalCenter: parent.verticalCenter
                     text: root.layoutText
                     color: "#cccccc"
+                    font.family: root.themeFont
                     font.pixelSize: 20
                     font.bold: true
                 }

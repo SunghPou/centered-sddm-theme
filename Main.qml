@@ -62,6 +62,7 @@ Rectangle {
                 text: root.userName
                 color: "white"
                 font.pixelSize: 20
+                font.bold: true
             }
             MouseArea {
                 anchors.fill: parent
@@ -86,6 +87,7 @@ Rectangle {
                 anchors.margins: 14
                 echoMode: TextInput.Password
                 color: "white"
+                font.bold: true
                 verticalAlignment: TextInput.AlignVCenter
                 selectByMouse: true
                 Keys.onReturnPressed: root.tryLogin()
@@ -95,7 +97,7 @@ Rectangle {
 
         Row {
             width: 320
-            height: 30
+            topPadding: 16
 
             Item {
                 objectName: "sessionSwitch"
@@ -107,7 +109,8 @@ Rectangle {
                     anchors.verticalCenter: parent.verticalCenter
                     text: root.sessionName
                     color: "#cccccc"
-                    font.pixelSize: 14
+                    font.pixelSize: 20
+                    font.bold: true
                 }
                 MouseArea {
                     anchors.fill: parent
@@ -126,7 +129,8 @@ Rectangle {
                     anchors.verticalCenter: parent.verticalCenter
                     text: root.layoutText
                     color: "#cccccc"
-                    font.pixelSize: 14
+                    font.pixelSize: 20
+                    font.bold: true
                 }
                 MouseArea {
                     anchors.fill: parent

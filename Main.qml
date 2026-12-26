@@ -6,7 +6,7 @@ Rectangle {
     color: "black"
     focus: true
 
-    property string themeFont: "Iosevka Custom"
+    property string themeFont: "Iosevka Nerd Font"
 
     property int userIdx: Math.min(Math.max(userModel.lastIndex, 0), Math.max(userModel.count - 1, 0))
     property int sessionIdx: Math.min(Math.max(sessionModel.lastIndex, 0), Math.max(sessionModel.count - 1, 0))
@@ -65,7 +65,6 @@ Rectangle {
                 color: "white"
                 font.family: root.themeFont
                 font.pixelSize: 20
-                font.bold: true
             }
             MouseArea {
                 anchors.fill: parent
@@ -91,7 +90,6 @@ Rectangle {
                 echoMode: TextInput.Password
                 color: "white"
                 font.family: root.themeFont
-                font.bold: true
                 verticalAlignment: TextInput.AlignVCenter
                 selectByMouse: true
                 Keys.onReturnPressed: root.tryLogin()
@@ -101,7 +99,7 @@ Rectangle {
 
         Row {
             width: 320
-            topPadding: 13
+            topPadding: 0
 
             Item {
                 objectName: "sessionSwitch"
@@ -115,7 +113,6 @@ Rectangle {
                     color: "#cccccc"
                     font.family: root.themeFont
                     font.pixelSize: 20
-                    font.bold: true
                 }
                 MouseArea {
                     anchors.fill: parent
@@ -136,7 +133,6 @@ Rectangle {
                     color: "#cccccc"
                     font.family: root.themeFont
                     font.pixelSize: 20
-                    font.bold: true
                 }
                 MouseArea {
                     anchors.fill: parent

@@ -21,6 +21,6 @@ for id in $(xinput list --id-only 2>/dev/null); do
     if xinput list-props "$id" 2>/dev/null | grep -q 'libinput Accel Speed'; then
         xinput set-prop "$id" 'libinput Accel Profile Enabled' 0 1 0 2>/dev/null ||
             xinput set-prop "$id" 'libinput Accel Profile Enabled' 0 1 2>/dev/null
-        xinput set-prop "$id" 'libinput Accel Speed' -0.25 2>/dev/null || true
+        xinput set-prop "$id" 'libinput Accel Speed' -0.15 2>/dev/null || true
     fi
 done

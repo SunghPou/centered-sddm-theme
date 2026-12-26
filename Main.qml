@@ -101,7 +101,7 @@ Rectangle {
 
         Row {
             width: 320
-            topPadding: 16
+            topPadding: 13
 
             Item {
                 objectName: "sessionSwitch"

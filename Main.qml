@@ -64,7 +64,7 @@ Rectangle {
                 text: root.userName
                 color: "white"
                 font.family: root.themeFont
-                font.pixelSize: 20
+                font.pixelSize: 19
             }
             MouseArea {
                 anchors.fill: parent
@@ -78,7 +78,7 @@ Rectangle {
             height: 56
             color: "#22000000"
             border.color: "white"
-            border.width: 1
+            border.width: 2
             radius: 0
 
             TextInput {
@@ -88,6 +88,7 @@ Rectangle {
                 anchors.fill: parent
                 anchors.margins: 14
                 echoMode: TextInput.Password
+                passwordCharacter: "▪"
                 color: "white"
                 font.family: root.themeFont
                 verticalAlignment: TextInput.AlignVCenter
@@ -112,7 +113,7 @@ Rectangle {
                     text: root.sessionName
                     color: "#cccccc"
                     font.family: root.themeFont
-                    font.pixelSize: 20
+                    font.pixelSize: 19
                 }
                 MouseArea {
                     anchors.fill: parent
@@ -132,7 +133,7 @@ Rectangle {
                     text: root.layoutText
                     color: "#cccccc"
                     font.family: root.themeFont
-                    font.pixelSize: 20
+                    font.pixelSize: 19
                 }
                 MouseArea {
                     anchors.fill: parent
